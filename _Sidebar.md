@@ -1,3 +1,3 @@
 Wellcome!!! 
 
-* [[add|math-add-endpoint]]
+* [[add|maddendpoint]]
