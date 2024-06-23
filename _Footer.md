@@ -1,1 +1,1 @@
-hello
+We don't recommend you use the pages bar on the side. Use the custom one(it has understandable names)
