@@ -1,6 +1,7 @@
 # The math/sub Http Docs
 
-#### Math/sub takes 2 integers or floats and returns the `arg1` subtracted by `arg2`.   Representation: arg1 - arg2
+Math/sub takes 2 integers or floats and returns the `arg1` subtracted by `arg2`.   
+Representation: arg1 - arg2
 ---------
 
 ## Http request format
