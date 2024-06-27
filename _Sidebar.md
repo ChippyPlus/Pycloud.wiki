@@ -1,5 +1,6 @@
 Wellcome!!! 
 
+### math endpoints
 * [[add|maddendpoint]]
 * [[sub|msub]]
 * [[mul|mmul]]
@@ -7,3 +8,8 @@ Wellcome!!!
 * [[pow|mpow]]
 * [[mod|mmod]]
 * [[eva|meva]]
+
+### crypt endpoints
+* [[rsa|crsa]]
+* [[fernet|cfernet]]
+* [[passcode|cpasscode]]
