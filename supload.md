@@ -29,7 +29,8 @@ Authorization: Bearer SuperSecrectKey!
 ```
 |key| value|
 |-|-|
-|zoo_backend|hippoRampageHistory.log|
+|zoo_backend|hippoRampageHistory.log|  
+
 response
 
 ```
