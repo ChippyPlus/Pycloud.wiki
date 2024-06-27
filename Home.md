@@ -1,1 +1,1 @@
-Welcome to the pi-cloud wiki!
+Welcome to the Pycloud wiki!
