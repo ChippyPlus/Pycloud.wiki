@@ -13,3 +13,8 @@ Wellcome!!!
 * [[rsa|crsa]]
 * [[fernet|cfernet]]
 * [[passcode|cpasscode]]
+
+### storage endpoints
+* [[createbucket|screatebucket]]
+* [[download|sdownload]]
+* [[upload|supload]]
